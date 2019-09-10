@@ -1,0 +1,31 @@
+<sdf version="1.6">
+  <world name="default">
+
+    <!-- Moon Gravity-->
+    <gravity>0 0 -9.81</gravity>
+
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+
+    <include>
+      <uri>model://golf_circuit_small</uri>
+      <pose>0 0 0 0 0 0</pose>
+    </include>
+
+
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <latitude_deg>35.652832</latitude_deg>
+      <longitude_deg>139.839478</longitude_deg>
+      <elevation>0.0</elevation>
+      <heading_deg>0</heading_deg>
+    </spherical_coordinates>
+
+
+
+
+  </world>
+</sdf>
