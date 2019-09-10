@@ -11,13 +11,13 @@
       <range>1000.0</range>
     </include>
 
-    <!--
+
     <include>
       <uri>model://warehouse_1</uri>
       <pose>0 0 0 0 0 0</pose>
       <range>1000.0</range>
     </include>
-    -->
+
 
     <include>
       <uri>model://conveyor_belt</uri>
