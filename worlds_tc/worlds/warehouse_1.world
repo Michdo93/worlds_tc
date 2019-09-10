@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <sdf version="1.6">
   <world name="default">
 
@@ -10,31 +11,36 @@
       <range>1000.0</range>
     </include>
 
-
+    <!--
     <include>
       <uri>model://warehouse_1</uri>
       <pose>0 0 0 0 0 0</pose>
       <range>1000.0</range>
     </include>
-
+    -->
 
     <include>
       <uri>model://conveyor_belt</uri>
       <pose>-4.384904 -3.144080 0 0 0 0</pose>
     </include>
 
+    <include>
+      <uri>model://visual_conveyor_belt</uri>
+      <pose>-4.384904 -3.144080 0 0 0 0</pose>
+    </include>
+
 
     <include>
       <uri>model://workcell_bin_1</uri>
-      <name>model://workcell_bin_0</name>
+      <name>workcell_bin_0</name>
       <pose>-5.076478 -3.130400 0 0 0 0</pose>
       <range>1000.0</range>
     </include>
 
     <include>
       <uri>model://workcell_bin_1</uri>
-      <name>model://workcell_bin_1</name>
-      <pose>5.536731 -3.130404 0 0 0 0</pose>
+      <name>workcell_bin_1</name>
+      <pose>5.49143 -3.130404 0 0 0 0</pose>
       <range>1000.0</range>
     </include>
 
