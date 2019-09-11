@@ -19,7 +19,7 @@
      <visual name='visual_1'>
       <geometry>
           <mesh>
-            <uri>model://figurine_3/meshes/model_scaled_v2.dae</uri>
+            <uri>model://figurine_3/meshes/model_scaled_v3.dae</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
