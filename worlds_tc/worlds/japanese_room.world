@@ -16,6 +16,27 @@
     </include>
 
 
+    <include>
+      <uri>model://cup_blue</uri>
+      <pose>-5.963014 -0.933741 0.759864 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://cup_glass</uri>
+      <pose>-5.646652 -5.501081 0.759864 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://figurine_3</uri>
+      <pose>-2.792741 -5.501081 0.759864 0 0 0</pose>
+    </include>
+
+    <include>
+      <uri>model://tea_box</uri>
+      <pose>-10.037531 -5.501081 0.759864 0 0 0</pose>
+    </include>
+
+
     <spherical_coordinates>
       <surface_model>EARTH_WGS84</surface_model>
       <latitude_deg>35.652832</latitude_deg>
