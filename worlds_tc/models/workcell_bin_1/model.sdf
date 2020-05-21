@@ -6,7 +6,7 @@
       <visual name="visual">
         <geometry>
           <mesh>
-            <uri>model://workcell_bin/meshes/bin.dae</uri>
+            <uri>model://workcell_bin_1/meshes/bin.dae</uri>
           </mesh>
         </geometry>
       </visual>
