@@ -6,7 +6,7 @@
         <pose frame=''>0 0 0 0 -0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://japanese_teahouse/meshes/model_fbx_dae_export.dae</uri>
+            <uri>model://japanese_teahouse/meshes/model_fbx_dae_export_open_doors.dae</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -19,7 +19,7 @@
         <pose frame=''>0 0 0 0 -0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://japanese_teahouse/meshes/model_fbx_dae_export.dae</uri>
+            <uri>model://japanese_teahouse/meshes/model_fbx_dae_export_open_doors.dae</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
