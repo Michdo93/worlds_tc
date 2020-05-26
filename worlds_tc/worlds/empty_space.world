@@ -4,7 +4,11 @@
     <!-- Moon Gravity-->
     <gravity>0 0 -9.81</gravity>
 
+    <include>
+        <uri>model://ground_plane</uri>
+    </include>
 
+    
     <spherical_coordinates>
       <surface_model>EARTH_WGS84</surface_model>
       <latitude_deg>35.652832</latitude_deg>
