@@ -19,7 +19,7 @@
         <pose frame=''>0 0 0 0 -0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://donut_frost_1/meshes/donut2_bread_v2.dae</uri>
+            <uri>model://donut_frost_1/meshes/donut_noetic_v1.dae</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
@@ -33,39 +33,12 @@
         <pose frame=''>0 0 0 0 -0 0</pose>
         <geometry>
           <mesh>
-            <uri>model://donut_frost_1/meshes/donut_frost_col.stl</uri>
+            <uri>model://donut_frost_1/meshes/donut_noetic_v1_col.stl</uri>
             <scale>1 1 1</scale>
           </mesh>
         </geometry>
        </collision>
 
-
-      <visual name='visual_2'>
-        <pose frame=''>0 0 0 0 -0 0</pose>
-        <geometry>
-          <mesh>
-            <uri>model://donut_frost_1/meshes/donut2_frost.dae</uri>
-            <scale>1 1 1</scale>
-          </mesh>
-        </geometry>
-
-        <cast_shadows>1</cast_shadows>
-        <transparency>0</transparency>
-      </visual>
-
-
-      <visual name='visual_3'>
-        <pose frame=''>0 0 0 0 -0 0</pose>
-        <geometry>
-          <mesh>
-            <uri>model://donut_frost_1/meshes/donut2_dust.dae</uri>
-            <scale>1 1 1</scale>
-          </mesh>
-        </geometry>
-
-        <cast_shadows>1</cast_shadows>
-        <transparency>0</transparency>
-      </visual>
 
 
     </link>
